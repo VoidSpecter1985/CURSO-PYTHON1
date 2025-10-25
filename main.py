@@ -4,7 +4,7 @@ def verificar(valor):
     # Comprobación de casos especiales
     if valor == 20:
         print("Has ingresado el número veinte")
-    elif valor == 10:
+    elif valor == 8:
         print("¡El número diez es un comodín!")
     elif valor % 2 == 0:
         print("El número ingresado es par")
