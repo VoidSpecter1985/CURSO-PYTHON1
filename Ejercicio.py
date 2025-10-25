@@ -24,7 +24,7 @@ if __name__ == "__main__":
         entrada = int(input("Introduce un número: "))
         num = Numero(entrada)
         num.analizar()
-        num.dividir(2)  # Cambia este número si quieres sumar otro valor
+        num.dividir(4)  # Cambia este número si quieres sumar otro valor
     except ValueError:
         print("Por favor, ingresa un número válido.")
         print("Nueva Linea")
